@@ -32,3 +32,8 @@ project/
 │   └── style.css
 └── js/
     └── script.js
+
+<img width="1903" height="969" alt="Screenshot 2026-04-04 000725" src="https://github.com/user-attachments/assets/090c7b8c-88fd-4568-91b1-506652b050bc" />
+<img width="1865" height="861" alt="Screenshot 2026-04-04 100139" src="https://github.com/user-attachments/assets/174378b7-e1ad-4fb1-930b-bf2a4427238e" />
+<img width="636" height="453" alt="Screenshot 2026-04-04 100211" src="https://github.com/user-attachments/assets/0e265432-0429-41ea-ac53-5c5bc4c19c96" />
+
